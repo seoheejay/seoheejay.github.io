@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeong Seohee | Portfolio</title>
+<meta name="description" content="백엔드 개발자 정서희의 포트폴리오">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+<div class="bar" id="bar">
+  <a class="bar-name" href="#top">Jeong Seohee</a>
+  <nav>
+    <a href="#p1">01</a><a href="#p2">02</a><a href="#p3">03</a><a href="#p4">04</a>
+    <a href="#archive">Archive</a><a href="#about">About</a>
+  </nav>
+</div>
+
+<!-- COVER -->
+<header class="cover" id="top">
+  <div class="cover-top">
+    <span>Portfolio 2026</span>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#archive">Archive</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+
+  <h1 class="name">Jeong<br>Seohee</h1>
+
+  <div class="cover-bottom">
+    <p class="intro">
+      백엔드 개발자 정서희입니다.<br>
+      부족한 부분을 발견하면 스스로 학습 목표를 세우고, 배운 내용은 작게라도 직접 만들어 보며 익힙니다.
+      Spring Boot와 JPA로 서비스를 만들어 왔고, 요즘은 AI 코딩 도구를 활용해
+      반복 업무를 자동화하는 도구를 만들고 있습니다.
+    </p>
+    <dl class="contact">
+      <dt>Mail</dt><dd><a href="mailto:seoheejay@gmail.com">seoheejay@gmail.com</a></dd>
+      <dt>GitHub</dt><dd><a href="https://github.com/seoheejay" target="_blank" rel="noopener">seoheejay</a></dd>
+      <dt>Blog</dt><dd><a href="https://blog.naver.com/jay_studyblog" target="_blank" rel="noopener">jay_studyblog</a></dd>
+    </dl>
+  </div>
+</header>
+
+<!-- CONTENTS -->
+<section class="contents" id="work">
+  <h2 class="label">Selected Work</h2>
+  <ol class="toc">
+    <li><a href="#p1"><span class="no">01</span><span class="t">사랑공작소</span><span class="d">AI 이상형 매칭 서비스</span><span class="y">2024–25</span></a></li>
+    <li><a href="#p2"><span class="no">02</span><span class="t">구독숲</span><span class="d">구독 지출 관리 플랫폼</span><span class="y">2025</span></a></li>
+    <li><a href="#p3"><span class="no">03</span><span class="t">RPA Tool</span><span class="d">노드 기반 업무 자동화 도구</span><span class="y">2026</span></a></li>
+    <li><a href="#p4"><span class="no">04</span><span class="t">NewsFlow</span><span class="d">뉴스 수집 · 메일 발송 자동화</span><span class="y">2026</span></a></li>
+  </ol>
+</section>
+
+<!-- 01 -->
+<article class="work" id="p1">
+  <div class="work-no">01</div>
+  <div class="work-body">
+    <h3>사랑공작소</h3>
+    <p class="hook">사진 한 장으로 닮은 사람을 찾고,<br>매일 주어지는 미션으로 가까워지는 매칭 서비스.</p>
+
+    <a class="shot" href="https://youtu.be/lzIPmR2638s" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/lzIPmR2638s/sddefault.jpg" alt="사랑공작소 앱 시연 화면" loading="lazy">
+      <span class="play">시연영상 보기 ↗</span>
+    </a>
+
+    <table class="spec">
+      <tr><th>기간</th><td>2024.11 – 2025.05 졸업 프로젝트, 이후 혼자 개선</td></tr>
+      <tr><th>역할</th><td>팀장, 백엔드</td></tr>
+      <tr><th>기술</th><td>Spring Boot, JPA, MariaDB, Spring Security, JWT, WebClient, Flask(AI 서버), Docker</td></tr>
+      <tr><th>링크</th><td><a href="https://github.com/2025capston/backend" target="_blank" rel="noopener">GitHub</a>&nbsp;&nbsp;<a href="https://youtu.be/lzIPmR2638s" target="_blank" rel="noopener">시연영상</a></td></tr>
+    </table>
+
+    <div class="split">
+      <div>
+        <h4>만든 것</h4>
+        <p>매칭 신청부터 수락, 일정 확정, 만남 결과까지 이어지는 백엔드 로직을 맡았습니다. 단계마다 허용되는 요청이 달라서, 상태를 ENUM으로 정의하고 각 상태에서 허용된 전이만 통과하도록 했습니다.</p>
+        <p>날짜, 시간, 장소 후보는 하나로 묶지 않고 각각 나눠 저장했습니다. 후보마다 따로 검증하고 조회할 수 있어 로직이 단순해졌고, 나중에 조건을 추가하기도 쉬웠습니다.</p>
+        <p>그 밖에 매일 랜덤 미션을 배정하는 스케줄러, 약속 3시간 전에 열리는 착장 미션, 양쪽이 모두 동의할 때만 연락처를 교환하는 기능, JWT 인증을 구현했습니다.</p>
+        <p>앞선 캡스톤 미니 프로젝트(교내 중고 거래)에서는 프론트와 백엔드의 변수명이 맞지 않아 나중에 맞추는 데 시간이 오래 걸렸습니다. 그래서 이번에는 변수명 통일 페이지를 먼저 만들어 두고 시작했습니다.</p>
+        <p>졸업 프로젝트가 끝난 뒤에도 코드를 다시 읽으며, 아쉬웠던 부분을 직접 찾아 고쳤습니다.</p>
+      </div>
+      <div>
+        <h4>고친 것</h4>
+        <dl class="fix">
+          <dt>이미지 전송</dt>
+          <dd>사진을 Base64로 보내면서 데이터 크기가 약 33% 늘고 서버 CPU 부담도 커졌습니다. Multipart 스트림 전송으로 바꿨습니다.</dd>
+          <dt>N+1 쿼리</dt>
+          <dd>미션 응답을 조회할 때 연관된 사용자마다 SELECT가 따로 나가는 N+1 문제가 있었습니다. Fetch Join으로 한 번에 조회하도록 고쳤습니다.</dd>
+          <dt>불필요한 UPDATE</dt>
+          <dd>엔티티를 수정할 때마다 save()를 호출하고 있었습니다. 트랜잭션 안의 변경 감지(Dirty Checking)에 맡기고 불필요한 호출을 없앴습니다.</dd>
+          <dt>순환 참조</dt>
+          <dd>@Data가 만든 toString()이 연관 엔티티를 서로 끝없이 참조했습니다. 연관관계를 LAZY로 통일하고 toString()에서 연관 필드를 뺐습니다.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <blockquote>시간이 제한된 상황에서 할 일이 많을수록, 팀장은 우선순위를 정해 무엇이 중요한지와 방향을 먼저 알려 주는 사람이어야 한다는 걸 배웠습니다.</blockquote>
+  
+    <a class="next" href="#p2"><span>Next</span>02 구독숲 →</a>
+  </div>
+</article>
+
+<!-- 02 -->
+<article class="work" id="p2">
+  <div class="work-no">02</div>
+  <div class="work-body">
+    <h3>구독숲</h3>
+    <p class="hook">여러 구독을 한곳에서 관리하고,<br>결제 3일 전에 알림을 보내 주는 서비스.</p>
+
+    <a class="shot" href="https://www.youtube.com/shorts/APhwCZPHRXc" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/APhwCZPHRXc/maxresdefault.jpg" alt="구독숲 앱 홈 화면" loading="lazy">
+      <span class="play">시연영상 보기 ↗</span>
+    </a>
+
+    <table class="spec">
+      <tr><th>기간</th><td>2025.07 – 2025.08 부트캠프 팀 프로젝트(4인), 이후 혼자 개선</td></tr>
+      <tr><th>역할</th><td>팀장, 백엔드</td></tr>
+      <tr><th>기술</th><td>Spring Boot, JPA, Native Query, MySQL, Firebase Cloud Messaging, Docker</td></tr>
+      <tr><th>링크</th><td><a href="https://github.com/seoheejay/subscription-manager" target="_blank" rel="noopener">GitHub</a>&nbsp;&nbsp;<a href="https://www.youtube.com/shorts/APhwCZPHRXc" target="_blank" rel="noopener">시연영상</a>&nbsp;&nbsp;<a href="https://github.com/SubscriptionForest" target="_blank" rel="noopener">팀 저장소</a></td></tr>
+    </table>
+
+    <div class="split">
+      <div>
+        <h4>만든 것</h4>
+        <p>구독 등록·수정·삭제·정렬과 대시보드 통계를 맡았습니다. 다음 결제일과 남은 일수는 애플리케이션에서 따로 계산하지 않고 DB 쿼리에서 바로 구했습니다.</p>
+        <p>매일 오전 9시에 결제 3일 전인 사용자를 찾아 FCM으로 푸시 알림을 보내는 스케줄러를 만들었습니다. 서비스 이름 자동완성과, 목록에 없는 서비스를 직접 등록하는 기능도 넣었습니다.</p>
+        <p>팀 프로젝트가 끝난 뒤에도 개인 저장소로 옮겨, 아쉬웠던 부분을 직접 찾아 고쳤습니다.</p>
+      </div>
+      <div>
+        <h4>고친 것</h4>
+        <dl class="fix">
+          <dt>알림 스케줄러</dt>
+          <dd>전체 구독을 조건 없이 메모리에 올린 뒤 자바에서 날짜를 비교하고 있었습니다. 데이터가 늘수록 메모리 부담이 커지는 구조라, 결제일까지 정확히 3일 남은 행만 DB에서 조회하도록 바꾸고 FCM 발송은 @Async로 비동기 처리했습니다.</dd>
+          <dt>대시보드 집계</dt>
+          <dd>20개가 넘는 카테고리가 코드에 하드코딩되어 있어 바꿀 때마다 재배포해야 했고, 개수는 list.size()로 세고 있었습니다. 카테고리를 DB로 옮기고 COUNT, SUM 집계 쿼리로 바꿨습니다.</dd>
+          <dt>검색</dt>
+          <dd>Netflix로 검색하면 넷플릭스가 나오지 않았습니다. 한글명과 영문명을 함께 저장해 어느 쪽으로도 찾을 수 있게 했습니다.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <blockquote>각자 맡은 기능만 보다 보니 서로의 코드를 잘 몰랐습니다. 코드 리뷰가 결국 팀 프로젝트의 완성도를 정한다는 걸 이때 느꼈습니다.</blockquote>
+  
+    <a class="next" href="#p3"><span>Next</span>03 RPA Tool →</a>
+  </div>
+</article>
+
+<!-- 03 -->
+<article class="work" id="p3">
+  <div class="work-no">03</div>
+  <div class="work-body">
+    <h3>RPA Tool</h3>
+    <p class="hook">노드를 연결해 브라우저, 엑셀, 메일 업무를<br>자동으로 처리하는 웹 기반 RPA 도구.</p>
+
+    <figure class="flow">
+      <ol>
+        <li><span>01</span>웹에서 순위 수집</li>
+        <li><span>02</span>엑셀로 정리</li>
+        <li><span>03</span>메일로 보고</li>
+      </ol>
+      <figcaption>검증에 쓴 워크플로우. 세 단계 모두 캔버스에서 노드로 연결해 실행했습니다.</figcaption>
+    </figure>
+
+    <table class="spec">
+      <tr><th>기간</th><td>2026.09 – 2026.10, 개인 프로젝트</td></tr>
+      <tr><th>역할</th><td>요구사항 정의, AI 코딩 도구를 활용한 구현과 검증</td></tr>
+      <tr><th>기술</th><td>React, React Flow, FastAPI, LangGraph, C# .NET, Playwright, ClosedXML, MailKit</td></tr>
+      <tr><th>링크</th><td><a href="https://github.com/seoheejay/rpa-tool" target="_blank" rel="noopener">GitHub</a></td></tr>
+    </table>
+
+    <div class="split">
+      <div>
+        <h4>만든 것</h4>
+        <p>캔버스에서 노드를 이어 워크플로우를 만들고 실행하면, 실행 이력과 단계별 로그까지 확인할 수 있는 도구입니다. 제어, 문자열, 날짜, 표, 웹, 엑셀, 파일, 메일까지 28가지 동작을 블록으로 제공합니다.</p>
+        <h4>작업 방식</h4>
+        <p>구현할 기능과 범위를 요구사항 명세서로 먼저 정리했고, 상세 설계와 구현은 AI 코딩 도구를 활용해 진행했습니다. 구현 결과가 설계와 달라진 부분은 따로 기록해 두었습니다.</p>
+        <p>마지막에는 순위 데이터를 수집해 엑셀로 정리하고 메일로 보고하는 워크플로우를 처음부터 끝까지 돌려, 요구사항대로 동작하는지 확인했습니다.</p>
+        <h4>1차 개발 뒤 돌아본 것</h4>
+        <p>요구사항에 정의된 기능은 다 구현했는데, QA에서 예상보다 훨씬 많은 오류가 나왔습니다. 처음엔 구현을 급하게 해서라고 생각했지만, QA 기록과 수정 내역을 거꾸로 따라가 유형별로 묶어 보니 요구사항 문서가 그 상황을 정의하지 않아서 생긴 오류가 더 많았습니다.</p>
+        <p>기다림과 타이밍, 오류 메시지, 입력 규칙, 실행 환경, 장애 상황처럼 아무도 정하지 않은 빈칸에서 그때그때 판단한 결과였습니다. 실제로 숫자로 적어 둔 요구는 지켜졌고, 숫자가 없는 요구에서 문제가 났습니다.</p>
+        <p>그래서 요구사항 문서에 보완할 장 구성과, 요구사항 한 줄마다 확인할 체크리스트를 만들었습니다. QA 항목에는 원인 분류와 관련 요구사항 번호를 달아, 발견한 문제가 다음 요구사항 정의에 반영되도록 하기로 했습니다.</p>
+      </div>
+      <div>
+        <h4>구조</h4>
+        <dl class="fix">
+          <dt>세 부분으로 나뉜 실행</dt>
+          <dd>화면(React Flow), 워크플로우 실행(FastAPI + LangGraph), 외부 시스템 조작(C# 엔진)이 나뉘어 있고, 브라우저나 엑셀을 직접 다루는 일은 엔진만 맡습니다.</dd>
+          <dt>Mock 엔진</dt>
+          <dd>실제 엔진과 같은 REST 규격의 Mock 엔진이 있어서, 엔진 없이도 화면과 백엔드를 실행하고 테스트할 수 있습니다.</dd>
+          <dt>실패 처리</dt>
+          <dd>실패는 예외 대신 유형별 결과로 돌아옵니다. 공통 오류 코드, 재시도, 단계별 변수 스냅샷으로 어디서 멈췄는지 볼 수 있습니다.</dd>
+          <dt>인증 정보 분리</dt>
+          <dd>워크플로우에는 계정 별칭만 저장하고, 실제 인증 정보는 엔진 설정 파일에 따로 둡니다.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <blockquote>요구사항 문서는 잘 될 때보다 안 될 때를 적는 문서여야 한다는 걸 배웠습니다.</blockquote>
+  
+    <a class="next" href="#p4"><span>Next</span>04 NewsFlow →</a>
+  </div>
+</article>
+
+<!-- 04 -->
+<article class="work" id="p4">
+  <div class="work-no">04</div>
+  <div class="work-body">
+    <h3>NewsFlow</h3>
+    <p class="hook">관심 키워드를 등록해 두면<br>새 기사만 골라 매일 아침 메일로 보내 주는 서비스.</p>
+
+    <figure class="flow">
+      <ol>
+        <li><span>01</span>RSS 피드 수집</li>
+        <li><span>02</span>키워드로 거르기</li>
+        <li><span>03</span>보낸 기사 빼기</li>
+        <li><span>04</span>아침 메일 발송</li>
+      </ol>
+      <figcaption>기사 하나가 메일에 실리기까지.</figcaption>
+    </figure>
+
+    <table class="spec">
+      <tr><th>기간</th><td>2026.09</td></tr>
+      <tr><th>역할</th><td>요구사항 정의, AI 코딩 도구를 활용한 구현과 검증</td></tr>
+      <tr><th>기술</th><td>FastAPI, SQLAlchemy, Alembic, Celery, Redis, MySQL, React, Playwright</td></tr>
+      <tr><th>링크</th><td><a href="https://github.com/seoheejay/newsflow" target="_blank" rel="noopener">GitHub</a></td></tr>
+    </table>
+
+    <div class="split">
+      <div>
+        <h4>만든 것</h4>
+        <p>여러 RSS 피드에서 키워드별로 기사를 모으고, 이미 보낸 기사는 제외한 뒤 정해진 시각에 HTML 메일로 보냅니다. 피드, 키워드, 발송 시각은 웹 화면에서 직접 관리할 수 있습니다.</p>
+        <h4>작업 방식</h4>
+        <p>사용자 요구사항(URS)과 소프트웨어 요구사항(SRS)을 먼저 정의하고, 구현은 AI 코딩 도구와 함께 진행했습니다.</p>
+        <p>코드 주석과 커밋 메시지에는 요구사항 번호를 달았습니다. AI가 만든 변경이 어떤 요구를 구현한 것인지 하나씩 대조할 수 있게 하려는 목적이었습니다.</p>
+      </div>
+      <div>
+        <h4>구조</h4>
+        <dl class="fix">
+          <dt>중복 기사</dt>
+          <dd>같은 기사도 UTM 같은 추적 파라미터 때문에 URL이 다를 수 있어서, URL을 정규화한 뒤 해시값으로 비교해 중복을 거릅니다.</dd>
+          <dt>예약 실행</dt>
+          <dd>Celery Beat가 1분마다 DB에 저장된 발송 시각을 확인합니다. 그래서 화면에서 시각을 바꿔도 재시작 없이 반영되고, 그 시각에 이미 실행된 기록이 있으면 다시 돌지 않습니다.</dd>
+          <dt>메일 화면</dt>
+          <dd>메일 클라이언트마다 CSS 처리가 달라서, 본문은 인라인 스타일과 table 레이아웃으로 만듭니다.</dd>
+          <dt>테스트</dt>
+          <dd>단위·API 테스트와 함께, 실제 워커와 DB를 띄운 환경에서 Playwright E2E 테스트를 돌립니다.</dd>
+        </dl>
+      </div>
+    </div>
+  
+    <a class="next" href="#archive"><span>Next</span>Archive →</a>
+  </div>
+</article>
+
+<!-- ARCHIVE -->
+<section class="archive" id="archive">
+  <h2 class="label">Archive</h2>
+  <ul class="arc">
+    <li><span class="y">2026</span><span class="t">TIL 노트 앱</span><span class="d">FastAPI 클린 아키텍처, JWT 인증, React</span><a href="https://github.com/seoheejay/TIL_application" target="_blank" rel="noopener">GitHub</a></li>
+    <li><span class="y">2026</span><span class="t">수강 신청 API</span><span class="d">Spring Boot, 비관적 락을 이용한 정원 동시성 제어</span><a href="https://github.com/seoheejay/enrollment" target="_blank" rel="noopener">GitHub</a></li>
+    <li><span class="y">2026</span><span class="t">공동구매 관리</span><span class="d">서버 없이 동작하는 PWA</span><a href="https://seoheejay.github.io/gonggu-list/" target="_blank" rel="noopener">Demo</a></li>
+    <li><span class="y">2025</span><span class="t">덕냠</span><span class="d">학생식당 앱, SwiftUI와 PHP 서버 (팀)</span><a href="https://github.com/seoheejay/2025ios_project" target="_blank" rel="noopener">GitHub</a></li>
+    <li><span class="y">2025</span><span class="t">휠택시</span><span class="d">휠체어 이용자를 위한 콜택시 앱, Kotlin</span><a href="https://github.com/seoheejay/wheeltaxi-android" target="_blank" rel="noopener">GitHub</a></li>
+    <li><span class="y">2024</span><span class="t">오타 교정 모델</span><span class="d">Ke-T5 파인튜닝, 데이터 수집과 전처리 (팀)</span><a href="https://youtu.be/W55Fr5v1cMk" target="_blank" rel="noopener">Video</a></li>
+    <li><span class="y">2024</span><span class="t">교내 중고 거래</span><span class="d">캡스톤 미니 프로젝트, 팀장, Flask 백엔드 (팀)</span><span></span></li>
+    <li><span class="y">2024</span><span class="t">한글 손글씨 인식</span><span class="d">CNN 모델 학습과 최적화 (팀)</span><span></span></li>
+    <li><span class="y">2024</span><span class="t">SW 졸업전시 웹사이트</span><span class="d">Spring Boot 게시판 기능 (팀)</span><span></span></li>
+    <li><span class="y">2023</span><span class="t">TODIS</span><span class="d">체감 날씨 기반 코디 추천, 기획과 PM (UMC)</span><span></span></li>
+  </ul>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <h2 class="label">About</h2>
+
+  <div class="about-lead">
+    <p>저는 결과만큼이나 과정이 중요하다고 생각합니다. 결과가 기대에 못 미치더라도 원인을 정리하고 다음 시도에서 더 나은 선택을 할 수 있다면, 그게 성장이라고 믿습니다. RPA Tool 1차 개발 뒤 QA 기록을 거꾸로 따라가며 요구사항 문서의 빈칸을 정리한 것도 같은 이유였습니다.</p>
+    <p>부족하다고 느낀 부분은 스스로 학습 목표를 세워 보완해 왔습니다. 졸업 프로젝트에 Spring Boot가 필요해 혼자 공부해서 도입했고, 전공 수업 밖의 실무 지식을 쌓고 싶어 학기 중에도 약 8개월간 부트캠프를 병행했습니다. 최근에는 AI 코딩 도구를 활용한 개발 방식에도 도전하고 있고, NewsFlow와 RPA Tool을 만들며 FastAPI, Celery, LangGraph를 처음 접하고 적용해 봤습니다.</p>
+    <p>2022년부터는 배운 내용을 기술 블로그에 정리해 왔습니다. 글로 정리하다 보면 제대로 이해하지 못한 부분이 드러나서, 다시 공부하며 채워 왔습니다. 프로젝트에서 막혔던 문제도 해결 과정과 함께 꼭 기록으로 남깁니다.</p>
+    <p>2학년 때 UMC에서 PM을 맡았을 때는 개발과 디자인을 잘 몰라 일정 조율이나 우선순위 판단에 한계를 느꼈습니다. 그래서 '실력이 좋은 PM'보다 '같이 일하기 편한 PM'이 되자는 목표를 세우고, 꼭 전달할 것과 생략해도 되는 것을 나누고 논의한 내용은 모두 노션에 정리해 공유했습니다. 역할보다 문제를 이해하는 깊이가 중요하다는 걸 이때 배웠고, 이후 프론트엔드와 백엔드 개발을 모두 경험하며 기술적인 이해를 쌓아 왔습니다.</p>
+    <p>GDSC에서는 운영진으로 파트별 스터디와 연합 행사를 운영했습니다. 코딩 학원에서는 약 2년 동안 스크래치, C언어, 파이썬, 마이크로비트 등을 가르쳤고, 2025년 6월부터는 수학도 함께 가르치며 명확하게 설명하는 연습을 많이 했습니다.</p>
+  </div>
+
+  <div class="about-grid">
+    <div>
+      <h4>Skills</h4>
+      <p><span>Backend</span><br>Java, Spring Boot, JPA<br>Python, FastAPI</p>
+      <p><span>Database</span><br>MySQL, MariaDB, Redis</p>
+      <p><span>Automation · AI 활용 프로젝트</span><br>Celery, LangGraph, Playwright, C#</p>
+      <p><span>Frontend · Mobile</span><br>React, Android, SwiftUI</p>
+      <p><span>Tools</span><br>Docker, Linux, Git</p>
+    </div>
+    <div>
+      <h4>Education</h4>
+      <p>덕성여자대학교 소프트웨어전공<br><span>2022 – 2026, 3.8 / 4.5</span></p>
+      <p>솔데스크 Java Spring 부트캠프<br><span>2025, 약 8개월 · 1,040시간</span></p>
+      <p>HELP University 단기 연수<br><span>2026, 말레이시아</span></p>
+    </div>
+    <div>
+      <h4>Activity</h4>
+      <p>씨큐브코딩·CMS 강사<br><span>2024 – 2026.03, 코딩<br>2025.06부터 수학 병행</span></p>
+      <p>GDSC Core Member (DevRel)<br><span>2023 – 2024, 스터디 · 연합 행사 운영</span></p>
+      <p>UMC 4기 Plan &amp; PM<br><span>2023.03 – 2023.08</span></p>
+      <p>기술 블로그 운영<br><span>2022 – 현재</span></p>
+    </div>
+    <div>
+      <h4>Certificates</h4>
+      <p>정보처리기사<br><span>2025</span></p>
+      <p>리눅스마스터 2급<br><span>2025</span></p>
+      <p>SQLD<br><span>2024</span></p>
+      <p>TOEIC Speaking IH<br><span>2026</span></p>
+      <p>환경AI디어대회 대상<br><span>2024</span></p>
+    </div>
+  </div>
+</section>
+
+<footer class="end">
+  <p>Thanks for reading.</p>
+  <a class="mail" href="mailto:seoheejay@gmail.com">seoheejay@gmail.com</a>
+</footer>
+
+<script>
+(function () {
+  var bar = document.getElementById('bar'), prog = document.getElementById('progress'),
+      cover = document.getElementById('top'),
+      links = [].slice.call(bar.querySelectorAll('nav a')),
+      secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function onScroll() {
+    var y = window.scrollY, h = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')';
+    bar.classList.toggle('on', y > cover.offsetHeight - 80);
+    var cur = -1;
+    secs.forEach(function (sec, i) { if (sec && sec.getBoundingClientRect().top < window.innerHeight * 0.4) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle('cur', i === cur); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+})();
+</script>
+</body>
+</html>
